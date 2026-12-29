@@ -1,11 +1,36 @@
-# form_uygulamasi
 
-A new Flutter project.
+Flutter Registration Form
 
-## Getting Started
+A simple registration form application built with Flutter and Dart.
 
-This project is a starting point for a Flutter application.
+ Features
 
+- Name input field
+- Password input field
+- Required field validation
+- Password length validation (10 characters)
+- Show and hide password functionality
+- Success and error messages
+- Centered layout with clean spacing
+
+ Technologies
+
+- Flutter
+- Dart
+
+ Project Status
+
+Currently under development. New features and improvements will be added in future updates.
+
+Getting Started
+
+1. Clone this repository.
+2. Open the project in Visual Studio Code.
+3. Run `flutter pub get` in the terminal.
+4. Start the application using `flutter run`.
+ Developer
+
+Created as a learning project to improve Flutter and mobile application development skills.
 A few resources to get you started if this is your first Flutter project:
 
 - [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
